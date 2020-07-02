@@ -101,7 +101,7 @@ not_found
 
 #### `::by_nbt`
 - `(nbt_path/*required*/, not_found = last)`
-- parameters of `[string type rule]`, `[number type rule]`, `[boolean type rule]`
+- parameters of `[string type rule]`, `[number type rule]`
 
 #### `::nbt_comparator`
 #### `::potion_effect`
