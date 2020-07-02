@@ -1,22 +1,19 @@
 - [Parameter](#parameter)
 - [Native Rule](#native-rule)
-    + [`[all rule]`](#--all-rule--)
-    + [`::none`](#---none-)
-    + [`[string type rule]`](#--string-type-rule--)
-    + [`[number type rule]`](#--number-type-rule--)
-    + [`[boolean type rule]`](#--boolean-type-rule--)
-    + [`::by_nbt`](#---by-nbt-)
-    + [`::nbt_comparator`](#---nbt-comparator-)
-    + [`::potion_effect`](#---potion-effect-)
-- [Syntax Shortcuts (syntactic sugar)](#syntax-shortcuts--syntactic-sugar-)
-  * [sub_rule](#sub-rule)
-  * [reverse](#reverse)
-  * [is_tag](#is-tag)
-  * [is_item](#is-item)
-  * [nbt for is_tag/is_item](#nbt-for-is-tag-is-item)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
+    - [`[all rule]`](#all-rule)
+    - [`::none`](#none)
+    - [`[string type rule]`](#string-type-rule)
+    - [`[number type rule]`](#number-type-rule)
+    - [`[boolean type rule]`](#boolean-type-rule)
+    - [`::by_nbt`](#by_nbt)
+    - [`::nbt_comparator`](#nbt_comparator)
+    - [`::potion_effect`](#potion_effect)
+- [Syntax Shortcuts (syntactic sugar)](#syntax-shortcuts-syntactic-sugar)
+  - [sub_rule](#sub_rule)
+  - [reverse](#reverse)
+  - [is_tag](#is_tag)
+  - [is_item](#is_item)
+  - [nbt for is_tag/is_item](#nbt-for-is_tagis_item)
 
 ## Parameter
 ```
