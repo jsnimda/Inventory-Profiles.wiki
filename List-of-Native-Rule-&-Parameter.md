@@ -87,6 +87,8 @@ not_found
 ::raw_id
 ::creative_menu_group_index
 ::damage
+::max_damage
+::durability
 ::enchantments_score(number_order = descending)
 ```
 
@@ -94,6 +96,7 @@ not_found
 - `(match = first, sub_rule_match = ::none, sub_rule_not_match = ::none)`
 ```
 ::has_custom_name
+::is_damageable
 ::match_nbt(nbt = {}, allow_extra = true)
 ::is_tag(tag_name/*required*/, require_nbt = not_required, nbt = {}, allow_extra = true)
 ::is_item(item_name/*required*/, require_nbt = not_required, nbt = {}, allow_extra = true)
